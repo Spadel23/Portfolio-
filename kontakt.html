@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt – Alex Andersson</title>
+  <meta name="description" content="Kontakta Alex Andersson via e-post, LinkedIn, GitHub eller kontaktformulär.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Hoppa till huvudinnehållet</a>
+  <header class="site-header">
+    <p class="site-header__brand">Alex Andersson</p>
+    <nav class="site-nav" aria-label="Huvudmeny">
+      <!-- JS: när knappen används ska menyn (data-js-target="menu") visas eller döljas och aria-expanded uppdateras -->
+      <button type="button" class="site-nav__toggle" data-js-action="toggle" aria-expanded="false" aria-controls="main-menu">Meny</button>
+      <ul class="site-nav__list" id="main-menu" data-js-target="menu">
+        <li class="site-nav__item"><a class="site-nav__link" href="index.html">Om mig</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="kompetenser.html">Kompetenser</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="projekt.html">Projekt</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="utbildning.html">Utbildning och erfarenhet</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="rekommendationer.html">Rekommendationer</a></li>
+        <li class="site-nav__item"><a class="site-nav__link site-nav__link--current" href="kontakt.html" aria-current="page">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" class="page">
+    <h1 class="page__title">Kontakt</h1>
+    <section class="contact-links" aria-labelledby="links-heading">
+      <h2 class="contact-links__heading" id="links-heading">Hitta mig online</h2>
+      <ul class="contact-links__list">
+        <li class="contact-links__item"><a class="contact-links__link" href="mailto:alex.andersson@example.com">Skicka e-post till Alex</a></li>
+        <li class="contact-links__item"><a class="contact-links__link" href="https://www.linkedin.com/in/alex-exempel">Alex profil på LinkedIn</a></li>
+        <li class="contact-links__item"><a class="contact-links__link" href="https://github.com/alex-exempel">Alex profil på GitHub</a></li>
+      </ul>
+      <!-- JS: när knappen används ska texten i data-text kopieras till urklipp och en bekräftelse visas i elementet med data-js-target="copy-message" -->
+      <button type="button" class="contact-links__copy" data-js-action="copy" data-text="alex.andersson@example.com">Kopiera e-postadress</button>
+      <p class="contact-links__message" data-js-target="copy-message" aria-live="polite"></p>
+    </section>
+    <section class="contact-form-section" aria-labelledby="form-heading">
+      <h2 class="contact-form-section__heading" id="form-heading">Skicka ett meddelande</h2>
+      <!-- JS: när formuläret skickas ska fälten kontrolleras och ett felmeddelande visas i elementet med data-js-target="form-message" -->
+      <form class="contact-form" action="tack.php" method="post" data-js-action="validate">
+        <div class="contact-form__field">
+          <label class="contact-form__label" for="name">Namn</label>
+          <input class="contact-form__input" type="text" id="name" name="name" autocomplete="name" required>
+        </div>
+        <div class="contact-form__field">
+          <label class="contact-form__label" for="email">E-postadress</label>
+          <input class="contact-form__input" type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+        <div class="contact-form__field">
+          <label class="contact-form__label" for="topic">Ämne</label>
+          <select class="contact-form__select" id="topic" name="topic" required>
+            <option value="">Välj ämne</option>
+            <option value="jobb">Jobberbjudande</option>
+            <option value="projekt">Samarbete i projekt</option>
+            <option value="annat">Något annat</option>
+          </select>
+        </div>
+        <fieldset class="contact-form__group">
+          <legend class="contact-form__legend">Hur vill du ha svar?</legend>
+          <div class="contact-form__option">
+            <input class="contact-form__radio" type="radio" id="reply-email" name="reply" value="e-post" checked>
+            <label class="contact-form__label contact-form__label--inline" for="reply-email">E-post</label>
+          </div>
+          <div class="contact-form__option">
+            <input class="contact-form__radio" type="radio" id="reply-phone" name="reply" value="telefon">
+            <label class="contact-form__label contact-form__label--inline" for="reply-phone">Telefon</label>
+          </div>
+        </fieldset>
+        <div class="contact-form__field">
+          <label class="contact-form__label" for="message">Meddelande</label>
+          <textarea class="contact-form__textarea" id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button class="contact-form__submit" type="submit">Skicka</button>
+        <p class="contact-form__message" data-js-target="form-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p class="site-footer__text">Fiktiv portfolio för Alex Andersson. Skapad i kursen Webbutveckling, 2026.</p>
+  </footer>
+</body>
+</html>

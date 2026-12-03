@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projekt – Alex Andersson</title>
+  <meta name="description" content="Projekt som Alex Andersson har byggt under utbildningen, med länkar till koden.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Hoppa till huvudinnehållet</a>
+  <header class="site-header">
+    <p class="site-header__brand">Alex Andersson</p>
+    <nav class="site-nav" aria-label="Huvudmeny">
+      <!-- JS: när knappen används ska menyn (data-js-target="menu") visas eller döljas och aria-expanded uppdateras -->
+      <button type="button" class="site-nav__toggle" data-js-action="toggle" aria-expanded="false" aria-controls="main-menu">Meny</button>
+      <ul class="site-nav__list" id="main-menu" data-js-target="menu">
+        <li class="site-nav__item"><a class="site-nav__link" href="index.html">Om mig</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="kompetenser.html">Kompetenser</a></li>
+        <li class="site-nav__item"><a class="site-nav__link site-nav__link--current" href="projekt.html" aria-current="page">Projekt</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="utbildning.html">Utbildning och erfarenhet</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="rekommendationer.html">Rekommendationer</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" class="page">
+    <h1 class="page__title">Projekt</h1>
+    <div class="project-filter" role="group" aria-label="Filtrera projekt">
+      <!-- JS: när en knapp används ska listan (data-js-target="project-list") visa bara projekt med samma data-category, "all" visar alla -->
+      <button type="button" class="project-filter__button" data-js-action="filter" data-category="all" aria-pressed="true">Alla</button>
+      <button type="button" class="project-filter__button" data-js-action="filter" data-category="web" aria-pressed="false">Webb</button>
+      <button type="button" class="project-filter__button" data-js-action="filter" data-category="php" aria-pressed="false">PHP</button>
+      <button type="button" class="project-filter__button" data-js-action="filter" data-category="js" aria-pressed="false">JavaScript</button>
+    </div>
+    <ul class="project-list" data-js-target="project-list">
+      <li class="project-list__item" data-category="web">
+        <article class="project-card">
+          <h2 class="project-card__title">Receptsajt</h2>
+          <p class="project-card__meta">Klar <time datetime="2026-02">2026-02</time></p>
+          <p class="project-card__text">En semantisk webbplats med recept, byggd i ren HTML och CSS.</p>
+          <a class="project-card__link" href="https://github.com/alex-exempel/receptsajt">Se koden för Receptsajt på GitHub</a>
+        </article>
+      </li>
+      <li class="project-list__item" data-category="php">
+        <article class="project-card">
+          <h2 class="project-card__title">Bokningsformulär</h2>
+          <p class="project-card__meta">Klar <time datetime="2026-04">2026-04</time></p>
+          <p class="project-card__text">Ett formulär som skickar data till en PHP-sida som visar en bekräftelse.</p>
+          <a class="project-card__link" href="https://github.com/alex-exempel/bokning">Se koden för Bokningsformulär på GitHub</a>
+        </article>
+      </li>
+      <li class="project-list__item" data-category="js">
+        <article class="project-card">
+          <h2 class="project-card__title">Väderwidget</h2>
+          <p class="project-card__meta">Klar <time datetime="2026-05">2026-05</time></p>
+          <p class="project-card__text">En liten widget som visar väder, förberedd med JS-krokar.</p>
+          <a class="project-card__link" href="https://github.com/alex-exempel/vader">Se koden för Väderwidget på GitHub</a>
+        </article>
+      </li>
+    </ul>
+  </main>
+  <footer class="site-footer">
+    <p class="site-footer__text">Fiktiv portfolio för Alex Andersson. Skapad i kursen Webbutveckling, 2026.</p>
+  </footer>
+</body>
+</html>

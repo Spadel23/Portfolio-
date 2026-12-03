@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kompetenser – Alex Andersson</title>
+  <meta name="description" content="Tabell över Alex Anderssons tekniska kompetenser och erfarenhetsnivå.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Hoppa till huvudinnehållet</a>
+  <header class="site-header">
+    <p class="site-header__brand">Alex Andersson</p>
+    <nav class="site-nav" aria-label="Huvudmeny">
+      <!-- JS: när knappen används ska menyn (data-js-target="menu") visas eller döljas och aria-expanded uppdateras -->
+      <button type="button" class="site-nav__toggle" data-js-action="toggle" aria-expanded="false" aria-controls="main-menu">Meny</button>
+      <ul class="site-nav__list" id="main-menu" data-js-target="menu">
+        <li class="site-nav__item"><a class="site-nav__link" href="index.html">Om mig</a></li>
+        <li class="site-nav__item"><a class="site-nav__link site-nav__link--current" href="kompetenser.html" aria-current="page">Kompetenser</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="projekt.html">Projekt</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="utbildning.html">Utbildning och erfarenhet</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="rekommendationer.html">Rekommendationer</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" class="page">
+    <h1 class="page__title">Kompetenser</h1>
+    <table class="skill-table">
+      <caption class="skill-table__caption">Mina tekniska kompetenser</caption>
+      <thead class="skill-table__head">
+        <tr class="skill-table__row">
+          <th class="skill-table__cell" scope="col">Kompetens</th>
+          <th class="skill-table__cell" scope="col">Nivå</th>
+          <th class="skill-table__cell" scope="col">Används till</th>
+        </tr>
+      </thead>
+      <tbody class="skill-table__body">
+          <tr class="skill-table__row">
+            <th class="skill-table__cell skill-table__cell--name" scope="row">HTML</th>
+            <td class="skill-table__cell">Avancerad</td>
+            <td class="skill-table__cell">Semantik, formulär och tillgänglighet</td>
+          </tr>
+          <tr class="skill-table__row">
+            <th class="skill-table__cell skill-table__cell--name" scope="row">CSS</th>
+            <td class="skill-table__cell">Medel</td>
+            <td class="skill-table__cell">BEM och responsiv design</td>
+          </tr>
+          <tr class="skill-table__row">
+            <th class="skill-table__cell skill-table__cell--name" scope="row">JavaScript</th>
+            <td class="skill-table__cell">Grundläggande</td>
+            <td class="skill-table__cell">DOM och händelser</td>
+          </tr>
+          <tr class="skill-table__row">
+            <th class="skill-table__cell skill-table__cell--name" scope="row">PHP</th>
+            <td class="skill-table__cell">Grundläggande</td>
+            <td class="skill-table__cell">Hantering av formulärdata</td>
+          </tr>
+          <tr class="skill-table__row">
+            <th class="skill-table__cell skill-table__cell--name" scope="row">Git och GitHub</th>
+            <td class="skill-table__cell">Medel</td>
+            <td class="skill-table__cell">Branches, pull requests och Projects</td>
+          </tr>
+      </tbody>
+    </table>
+  </main>
+  <footer class="site-footer">
+    <p class="site-footer__text">Fiktiv portfolio för Alex Andersson. Skapad i kursen Webbutveckling, 2026.</p>
+  </footer>
+</body>
+</html>

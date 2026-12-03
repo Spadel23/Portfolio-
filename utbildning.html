@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Utbildning och erfarenhet – Alex Andersson</title>
+  <meta name="description" content="Alex Anderssons utbildning och arbetslivserfarenhet.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Hoppa till huvudinnehållet</a>
+  <header class="site-header">
+    <p class="site-header__brand">Alex Andersson</p>
+    <nav class="site-nav" aria-label="Huvudmeny">
+      <!-- JS: när knappen används ska menyn (data-js-target="menu") visas eller döljas och aria-expanded uppdateras -->
+      <button type="button" class="site-nav__toggle" data-js-action="toggle" aria-expanded="false" aria-controls="main-menu">Meny</button>
+      <ul class="site-nav__list" id="main-menu" data-js-target="menu">
+        <li class="site-nav__item"><a class="site-nav__link" href="index.html">Om mig</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="kompetenser.html">Kompetenser</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="projekt.html">Projekt</a></li>
+        <li class="site-nav__item"><a class="site-nav__link site-nav__link--current" href="utbildning.html" aria-current="page">Utbildning och erfarenhet</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="rekommendationer.html">Rekommendationer</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" class="page">
+    <h1 class="page__title">Utbildning och erfarenhet</h1>
+    <section class="timeline" aria-labelledby="edu-heading">
+      <h2 class="timeline__heading" id="edu-heading">Utbildning</h2>
+      <ul class="timeline__list">
+        <li class="timeline__item">
+          <h3 class="timeline__title">Webbutvecklare, högskoleutbildning</h3>
+          <p class="timeline__meta"><time datetime="2025-08">2025</time> – pågående</p>
+          <p class="timeline__text">Frontend, backend och systemutveckling.</p>
+        </li>
+        <li class="timeline__item">
+          <h3 class="timeline__title">Teknikprogrammet, gymnasiet</h3>
+          <p class="timeline__meta"><time datetime="2021-08">2021</time> – <time datetime="2024-06">2024</time></p>
+          <p class="timeline__text">Inriktning informations- och medieteknik.</p>
+        </li>
+      </ul>
+    </section>
+    <section class="timeline" aria-labelledby="work-heading">
+      <h2 class="timeline__heading" id="work-heading">Erfarenhet</h2>
+      <ul class="timeline__list">
+        <li class="timeline__item">
+          <h3 class="timeline__title">Kundtjänstmedarbetare, deltid</h3>
+          <p class="timeline__meta"><time datetime="2024-09">2024</time> – <time datetime="2025-06">2025</time></p>
+          <p class="timeline__text">Kundkontakt och problemlösning.</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p class="site-footer__text">Fiktiv portfolio för Alex Andersson. Skapad i kursen Webbutveckling, 2026.</p>
+  </footer>
+</body>
+</html>

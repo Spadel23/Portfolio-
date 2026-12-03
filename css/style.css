@@ -1,0 +1,41 @@
+body {
+    font-family: system-ui, sans-serif;
+    line-height: 1.5;
+    margin: 0;
+    color: #1a1a1a;
+  }
+  
+  .skip-link {
+    position: absolute;
+    left: -999px;
+  }
+  
+  .skip-link:focus {
+    left: 0;
+    background: #fff;
+    padding: 0.5rem;
+  }
+  
+  .page {
+    max-width: 50rem;
+    margin: 0 auto;
+    padding: 1rem;
+  }
+  
+  .site-nav__link--current {
+    font-weight: bold;
+  }
+  
+  @media (min-width: 48em) {
+    .site-nav__toggle {
+      display: none;
+    }
+  
+    .site-nav__list {
+      display: flex !important;
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+    }
+  }
+  
