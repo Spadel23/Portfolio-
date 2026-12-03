@@ -3,49 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Om mig – Alex Andersson</title>
-  <meta name="description" content="Alex Andersson är en fiktiv webbutvecklare som vill arbeta med tillgängliga och välstrukturerade webbplatser.">
-  <link rel="stylesheet" href="css/style.css">
+  <title>Webbutveckling för natur och vardag | Lina Ek</title>
+  <meta name="description" content="Möt Lina Ek, en fiktiv student som vill skapa tillgängliga webbtjänster för friluftsliv, återbruk och lokala gemenskaper.">
+  <link rel="stylesheet" href="css/style.css"> 
   <script src="js/script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Hoppa till huvudinnehållet</a>
-  <header class="site-header">
-    <p class="site-header__brand">Alex Andersson</p>
-    <nav class="site-nav" aria-label="Huvudmeny">
-      <!-- JS: när knappen används ska menyn (data-js-target="menu") visas eller döljas och aria-expanded uppdateras -->
-      <button type="button" class="site-nav__toggle" data-js-action="toggle" aria-expanded="false" aria-controls="main-menu">Meny</button>
-      <ul class="site-nav__list" id="main-menu" data-js-target="menu">
-        <li class="site-nav__item"><a class="site-nav__link site-nav__link--current" href="index.html" aria-current="page">Om mig</a></li>
-        <li class="site-nav__item"><a class="site-nav__link" href="kompetenser.html">Kompetenser</a></li>
-        <li class="site-nav__item"><a class="site-nav__link" href="projekt.html">Projekt</a></li>
-        <li class="site-nav__item"><a class="site-nav__link" href="utbildning.html">Utbildning och erfarenhet</a></li>
-        <li class="site-nav__item"><a class="site-nav__link" href="rekommendationer.html">Rekommendationer</a></li>
-        <li class="site-nav__item"><a class="site-nav__link" href="kontakt.html">Kontakt</a></li>
-      </ul>
-    </nav>
-  </header>
-  <main id="main" class="page">
-    <h1 class="page__title">Om mig</h1>
-    <section class="about" aria-labelledby="about-heading">
-      <h2 class="about__heading" id="about-heading">Hej, jag är Alex</h2>
-      <figure class="about__figure">
-        <img class="about__image" src="images/profil.svg" alt="Illustration av en person som sitter vid en dator" width="400" height="400">
-        <figcaption class="about__caption">Alex vid skrivbordet, i full gång med nästa webbprojekt.</figcaption>
-      </figure>
-      <p class="about__text">Jag är student på webbutvecklarprogrammet och brinner för webbplatser som fungerar för alla, oavsett hur man tar sig fram på sidan. Jag gillar ren och semantisk kod där innehåll, utseende och beteende hålls isär.</p>
-    </section>
-    <section class="goals" aria-labelledby="goals-heading">
-      <h2 class="goals__heading" id="goals-heading">Det här vill jag arbeta med</h2>
-      <ul class="goals__list">
-        <li class="goals__item">Frontendutveckling med fokus på tillgänglighet</li>
-        <li class="goals__item">Webbplatser som går att hitta via sökmotorer</li>
-        <li class="goals__item">Samarbete i team med Git och Scrum</li>
-      </ul>
-    </section>
-  </main>
-  <footer class="site-footer">
-    <p class="site-footer__text">Fiktiv portfolio för Alex Andersson. Skapad i kursen Webbutveckling, 2026.</p>
-  </footer>
+<a href="#innehall">Hoppa till huvudinnehållet</a>
+<header class="site-header">
+  <div><a href="index.html">Lina Ek</a>
+  <nav class="main-nav" aria-label="Huvudmeny"><ul class="main-nav__list"><li><a class="main-nav__link main-nav__link--active" href="index.html" aria-current="page">Hem</a></li>
+<li><a class="main-nav__link" href="kompetenser.html">Kompetenser</a></li>
+<li><a class="main-nav__link" href="projekt.html">Projekt</a></li>
+<li><a class="main-nav__link" href="utbildning.html">Utbildning</a></li>
+<li><a class="main-nav__link" href="referenser.html">Referenser</a></li>
+<li><a class="main-nav__link" href="kontakt.html">Kontakt</a></li></ul></nav></div>
+</header>
+<main id="innehall">
+
+<section aria-labelledby="intro-title">
+  <div><p>Portfolio / webbutveckling</p>
+  <h1 id="intro-title">Små digitala lösningar. Mer plats för livet utanför skärmen.</h1>
+  <p>Jag är Lina Ek, en fiktiv student med intresse för gränssnitt som gör det enklare att hitta ut, dela resurser och delta i lokala aktiviteter.</p>
+  <a class="button" href="projekt.html">Utforska mina projekt</a></div>
+  <figure><img src="images/arbetsprocess.svg" width="640" height="480" alt="Tre steg i Linas arbetsprocess: lyssna på behov, bygga en lösning och testa med användare."><figcaption>Min arbetsprocess: lyssna, bygga och testa. Schematisk illustration för den fiktiva profilen.</figcaption></figure>
+</section>
+<section aria-labelledby="about-title"><h2 id="about-title">Från föreningsliv till webb</h2><p>I den fiktiva bakgrunden har jag hjälpt en friluftsförening att samla information om vandringar. Jag upptäckte hur svårt det kan vara att hitta rätt när datum, packlistor och kontaktuppgifter finns på olika ställen. Det väckte mitt intresse för tydliga digitala tjänster.</p></section>
+<section aria-labelledby="goals-title"><h2 id="goals-title">Det vill jag arbeta med</h2><ul><li>Frontend där innehållet fungerar med både tangentbord och skärmläsare.</li><li>Responsiva tjänster för friluftsorganisationer och lokala initiativ.</li><li>Samarbete mellan design, utveckling och användartestning.</li></ul></section>
+
+</main>
+<footer><div><p>Lina Ek · Fiktiv portfolio · 2026</p><p>Personen, meriterna och projekten är påhittade för ett utbildningsprojekt.</p><a href="kontakt.html">Till kontaktinformationen</a></div></footer>
 </body>
 </html>

@@ -1,41 +1,84 @@
+/* Grundlayout */
 body {
-    font-family: system-ui, sans-serif;
-    line-height: 1.5;
-    margin: 0;
-    color: #1a1a1a;
-  }
-  
-  .skip-link {
-    position: absolute;
-    left: -999px;
-  }
-  
-  .skip-link:focus {
-    left: 0;
-    background: #fff;
-    padding: 0.5rem;
-  }
-  
-  .page {
-    max-width: 50rem;
-    margin: 0 auto;
-    padding: 1rem;
-  }
-  
-  .site-nav__link--current {
-    font-weight: bold;
-  }
-  
-  @media (min-width: 48em) {
-    .site-nav__toggle {
-      display: none;
-    }
-  
-    .site-nav__list {
-      display: flex !important;
-      gap: 1rem;
-      list-style: none;
-      padding: 0;
-    }
-  }
-  
+  margin: 0;
+  line-height: 1.6;
+  background: #f4f6f8;
+  color: #222;
+}
+main, .site-header, footer {
+  max-width: 850px;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 6px;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 3px;
+}
+
+/* Meny (BEM) */
+.main-nav__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 0;
+  list-style: none;
+}
+.main-nav__link {
+  color: #333;
+  font-weight: bold;
+}
+.main-nav__link--active {
+  color: #1d4ed8;
+}
+
+/* Projekt och referenser (BEM) */
+.project-card, .testimonial-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-top: 15px;
+}
+.project-card--featured {
+  border-left: 4px solid #1d4ed8;
+}
+.project-card__title, .testimonial-card__author {
+  margin-top: 0;
+}
+
+/* Tabell och formulär (BEM) */
+.skills-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+.skills-table__cell {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.contact-form__group {
+  margin: 15px 0;
+  min-width: 0;
+}
+.contact-form__input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+}
+.button {
+  display: inline-block;
+  padding: 8px 14px;
+  background: #1d4ed8;
+  color: white;
+  border: none;
+}
+
+/* Förberedda CSS-krokar, inga fler stilregler behövs. */
+.main-nav { }
+.contact-form { }
