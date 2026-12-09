@@ -1,0 +1,87 @@
+/* Grundlayout */
+body {
+  margin: 0;
+  line-height: 1.6;
+  background: #f4f6f8;
+  color: #222;
+}
+main, .brand-header, .page-meta {
+  max-width: 850px;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 6px;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 3px;
+}
+
+/* Meny (BEM) */
+.main-nav { }
+.main-nav__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 0;
+  list-style: none;
+}
+.main-nav__link {
+  color: #333;
+  font-weight: bold;
+}
+.main-nav__link--active {
+  color: #1d4ed8;
+}
+
+/* Projekt och referenser (BEM) */
+.project-card, .testimonial-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-top: 15px;
+}
+.project-card--featured {
+  border-left: 4px solid #1d4ed8;
+}
+.project-card__title, .testimonial-card__author {
+  margin-top: 0;
+}
+
+/* Kompetensmatris (BEM - beskriver komponenten, inte <table>) */
+.skill-matrix {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+.skill-matrix__cell {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+/* Meddelandekomponent (BEM - beskriver komponenten, inte <form>/<input>) */
+.message-box { }
+.message-box__field {
+  margin: 15px 0;
+  min-width: 0;
+}
+.message-box__control {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+}
+
+/* Knapp (BEM) */
+.button {
+  display: inline-block;
+  padding: 8px 14px;
+  background: #1d4ed8;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
